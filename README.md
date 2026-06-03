@@ -1,7 +1,7 @@
 # animal-catalog-cpp
 Animal catalog project on C++
 
-A simple C++ console application that simulates a virtual zoo or pet catalog. This project was created to demonstrate and practice the core principles of Object-Oriented Programming (OOP).
+A simple C++ console application that simulates a virtual zoo or animal catalog. This project was created to demonstrate and practice the core principles of Object-Oriented Programming (OOP).
 
 Features:
 Base classes(Animal): stores general information like name and age and defines basic methods(makeSound, getInfo). 
